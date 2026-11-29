@@ -103,7 +103,7 @@ You pay per review delivered, a small fee for each page that returns reviews, an
 }
 ```
 
-The dataset has three ready-made views: **Reviews**, **Reviewers** and **Page summary**. A row with a `notice` field instead of a review explains a link that could not be read, and is free.
+The dataset has three ready-made views: **Reviews**, **Reviewers** and **Page summary**. A row with a `notice` field instead of a review explains a link that could not be read, and is not charged.
 
 ## Other Actors you might need
 
@@ -111,11 +111,11 @@ The dataset has three ready-made views: **Reviews**, **Reviewers** and **Page su
 
 | Actor | What it adds |
 |---|---|
-| **[Facebook Ads Scraper Pro](https://apify.com/dz_omar/facebook-ads-scraper-pro?fpr=smcx63)** | Extract Facebook Ad Library data: creatives, targeting & metrics. |
+| **[Facebook Ads Scraper Pro](https://apify.com/dz_omar/facebook-ads-scraper-pro?fpr=smcx63)** | Ad Library, EU Reach & Targeting |
 | **[Facebook Comment Scraper](https://apify.com/dz_omar/facebook-comment-scraper?fpr=smcx63)** | Comments & threaded replies from Facebook reels, videos, photos, posts & groups |
-| **[Facebook Posts Scraper](https://apify.com/dz_omar/facebook-posts-scraper?fpr=smcx63)** | Groups & Profiles & NO COOKIES |
+| **[Facebook Posts Scraper](https://apify.com/dz_omar/facebook-posts-scraper?fpr=smcx63)** | Scrape posts from public Facebook pages, profiles and public groups — no login or cookies. |
 | **[Facebook Marketplace Scraper](https://apify.com/dz_omar/facebook-marketplace-scraper?fpr=smcx63)** | Sellers, Vehicles & Rentals |
-| **[Facebook Ads URL Parser](https://apify.com/dz_omar/facebook-ads-url?fpr=smcx63)** | Copy any Facebook Ad Library URL and instantly extract ads data. |
+| **[Facebook Ad Library Scraper](https://apify.com/dz_omar/facebook-ads-url?fpr=smcx63)** | Paste any Ad Library URL and get the ads as they are scraped |
 
 <!-- RECOMMENDED:END -->
 
@@ -162,7 +162,7 @@ Group, post, photo and event links are skipped with a notice row that says what 
 ## Legal & compliance
 
 - **Public data only** — processes publicly available data.
-- **Rate limiting** — respects source-service limits and terms of use.
+- **Rate limiting** — modest request rates with back-off.
 - **Data protection** — no storage of personal information or unauthorized data collection.
 - **Commercial use** — suitable for business intelligence and research.
 - No affiliation with or endorsement by Facebook or Meta is implied.
