@@ -1,4 +1,4 @@
-**[Facebook Reviews Scraper](https://apify.com/dz_omar/facebook-reviews-scraper?fpr=smcx63)** collects the reviews of any public Facebook page: who recommends it, who does not, what they wrote, when, and how the page answered. Paste page links, click **Start**, download JSON, CSV or Excel. No Facebook account, no cookies.
+**[Facebook Reviews Scraper](https://apify.com/dz_omar/facebook-reviews-scraper?fpr=smcx63)** collects the reviews of any public Facebook page: who recommends it, who does not, what they wrote, when, and how the page answered. Paste page links, click **Start**, download JSON, CSV or Excel. No Facebook account, no cookies. **1,000 reviews cost $0.45, Apify usage included.**
 
 Perfect for **reputation monitoring**, **competitor research** and **customer-feedback analysis** when you need every review in a spreadsheet instead of scrolling a page.
 
@@ -36,16 +36,14 @@ Running it on Apify gives you **API access**, **scheduling**, **monitoring**, **
 
 ## How much does it cost to scrape Facebook reviews?
 
-You pay per review delivered, a small fee for each page that returns reviews, and a start fee. Prices depend on your Apify plan:
+**1,000 reviews cost $0.45, Apify's platform usage included.** You pay per review delivered, plus $0.00045 for each page that returns reviews and $0.00005 for each run.
 
-| Event | FREE | BRONZE | SILVER | GOLD |
+| Price per 1,000 | No paid plan | Starter | Scale | Business and higher |
 |---|---|---|---|---|
-| Review | $0.0020 | $0.0016 | $0.0013 | $0.0011 |
-| Page scraped (once per page with reviews) | $0.0020 | $0.0020 | $0.0020 | $0.0020 |
-| Actor start (once per run) | $0.0020 | $0.0020 | $0.0020 | $0.0020 |
+| Review | $0.45 | $0.45 | $0.405 | $0.36 |
+| Page (once per page with reviews) | $0.45 | $0.45 | $0.405 | $0.36 |
 
-- **1,000 reviews** cost about **$2.00** on the FREE plan and **$1.10** on GOLD (+ page and start fees).
-- Example (FREE plan): 20 reviews from one page = 20 × $0.002 + $0.002 page + $0.002 start = **$0.044**.
+- **Example:** 200 reviews from 10 pages cost about **$0.095**, or **$0.076** on Business.
 - Pages with no visible reviews, links that are not pages, and notice rows are never charged.
 - Set **Max cost per run** to cap spending: the Actor stops at the cap and delivers exactly what was charged.
 - Test with `10` reviews first.
